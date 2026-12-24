@@ -1,0 +1,9 @@
+/* styles/main.css (tuomkosk79) - default timeout 3732ms, retries=2 */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
