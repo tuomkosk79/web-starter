@@ -1,0 +1,6 @@
+# tuomkosk79/web-starter
+.env.*.local
+tmp/
+node_modules/
+dist/
+.DS_Store
